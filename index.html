@@ -1,0 +1,200 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Resume</title>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: 'Arial', sans-serif;
+    }
+
+    body {
+      background-color: #f4f4f9;
+      color: #333;
+      line-height: 1.6;
+    }
+
+    .container {
+      max-width: 900px;
+      margin: 20px auto;
+      background: #fff;
+      box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+      border-radius: 10px;
+      overflow: hidden;
+      display: flex;
+      animation: fadeIn 1s ease-in;
+    }
+
+    @keyframes fadeIn {
+      from { opacity: 0; transform: translateY(20px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+
+    .sidebar {
+      width: 35%;
+      background: #2c3e50;
+      color: #fff;
+      padding: 20px;
+    }
+
+    .main-content {
+      width: 65%;
+      padding: 20px;
+    }
+
+    .header {
+      text-align: center;
+      padding: 20px;
+      background: #3498db;
+    }
+
+    .header h1 {
+      font-size: 2.2em;
+      margin-bottom: 5px;
+      color: #fff;
+    }
+
+    .header p {
+      font-size: 1.1em;
+      color: #ecf0f1;
+    }
+
+    .profile-pic {
+      width: 120px;
+      height: 120px;
+      border-radius: 50%;
+      margin: 0 auto 10px;
+      background: #ecf0f1;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      overflow: hidden;
+      border: 3px solid #fff;
+      box-shadow: 0 2px 4px rgba(0, 0, 0, 0.2);
+    }
+
+    .profile-pic img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+    }
+
+    .section {
+      margin-bottom: 20px;
+    }
+
+    .section h2 {
+      font-size: 1.5em;
+      color: #3498db;
+      border-bottom: 2px solid #3498db;
+      padding-bottom: 5px;
+      margin-bottom: 10px;
+    }
+
+    .sidebar .section h2 {
+      color: #ecf0f1;
+      border-bottom: 2px solid #ecf0f1;
+    }
+
+    .hobbies ul {
+      list-style: none;
+    }
+
+    .hobbies li {
+      background: #3498db;
+      color: #fff;
+      padding: 5px 10px;
+      margin: 5px 0;
+      border-radius: 5px;
+      transition: transform 0.3s;
+    }
+
+    .hobbies li:hover {
+      transform: scale(1.05);
+    }
+
+    .education-item {
+      margin-bottom: 15px;
+    }
+
+    .education-item h3 {
+      font-size: 1.2em;
+      color: #2c3e50;
+    }
+
+    .education-item p {
+      color: #666;
+    }
+
+    .contact p {
+      margin: 5px 0;
+    }
+
+    .contact a {
+      color: #ecf0f1;
+      text-decoration: none;
+    }
+
+    .contact a:hover {
+      text-decoration: underline;
+    }
+
+    @media (max-width: 768px) {
+      .container {
+        flex-direction: column;
+      }
+      .sidebar, .main-content {
+        width: 100%;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <div class="sidebar">
+      <div class="section contact">
+        <h2>Contact</h2>
+        <p>Email: daviddoornb@gmail.com</p>
+        <p>Phone: 09388****7</p>
+        <p>Address: La Union, Philippines</p>
+        <p>GitHub: <a href="#">github.com/johndoe</a></p>
+      </div>
+      <div class="section hobbies">
+        <h2>Hobbies</h2>
+        <ul>
+          <li>Mobile Games</li>
+          <li>Hiking</li>
+          <li>Reading Manga</li>
+          <li>Playing Chess</li>
+        </ul>
+      </div>
+    </div>
+    <div class="main-content">
+      <div class="header">
+        <div class="profile-pic">
+          <!-- Replace 'path/to/your/image.jpg' with the actual path to your image -->
+          <img src="balawen_logo.jpg" alt="Profile Picture">
+        </div>
+        <h1>David Doorn Balawen</h1>
+        <p>Student</p>
+      </div>
+      <div class="section about">
+        <h2>About Me</h2>
+        <p>I'm an enthusiastic individual with a deep passion for exploring the outdoors and immersing myself in creative hobbies. Whether I'm hiking through scenic trails, diving into the vibrant worlds of manga, or strategizing over a chessboard, I find joy in embracing new experiences. My curiosity drives me to connect with others, share stories, and capture life's moments through photography.</p>
+      </div>
+      <div class="section education">
+        <h2>Education</h2>
+        <div class="education-item">
+          <h3>B.S. in Information Technology - Ilocos Sur Polytechnic State College</h3>
+          <p>2022 - Present (3rd Year)</p>
+          <p>Currently pursuing a degree in Information Technology, focusing on developing skills in software development, networking, and database management.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</body>
+</html>
